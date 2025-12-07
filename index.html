@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona Główna | Kokoszka Projects</title>
+
+    <style>
+        /* --- RESET I PALETA KOLORÓW --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-dark: #1A1A1A;       /* Głęboka czerń */
+            --bg-card: #282828;       /* Ciemne karty */
+            --text-light: #EEEEEE;    /* Jasny tekst */
+            --accent-main: #00FF99;   /* Neonowy Zielony Akcent */
+            --border-gray: #444444;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* --- NAGŁÓWEK I NAWIGACJA --- */
+        header {
+            background-color: var(--bg-card);
+            padding: 1.5rem 2rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+            border-bottom: 2px solid var(--accent-main);
+        }
+
+        header h1 {
+            font-size: 2rem;
+            color: var(--accent-main);
+            text-shadow: 0 0 5px rgba(0, 255, 153, 0.6);
+            margin-bottom: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            /* Płynna animacja dla linków */
+            transition: color 0.3s, border-bottom 0.3s;
+            padding-bottom: 5px;
+        }
+
+        nav a:hover {
+            color: var(--accent-main);
+            border-bottom: 2px solid var(--accent-main);
+        }
+
+        /* --- TREŚĆ GŁÓWNA I KARTY --- */
+        main {
+            flex-grow: 1;
+            padding: 3rem 2rem;
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        section {
+            background-color: var(--bg-card);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            /* ANIMACJA GŁÓWNA: Płynne przejście */
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        
+        /* Efekt "WOW" na najazd myszką */
+        section:hover {
+            transform: scale(1.01) translateY(-5px); /* Lekkie powiększenie i podniesienie */
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.8); /* Głęboki, dynamiczny cień */
+            border-left: 5px solid var(--accent-main);
+        }
+
+        h2 {
+            color: var(--accent-main);
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--border-gray);
+            padding-bottom: 0.5rem;
+        }
+        
+        /* --- STYLIZACJA ELEMENTÓW WEWNĘTRZNYCH --- */
+        #pogoda p {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--accent-main);
+        }
+
+        footer {
+            background-color: var(--bg-card);
+            color: #888;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.8rem;
+            margin-top: auto;
+            border-top: 1px solid var(--border-gray);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Osobista Strona Kokoszka</h1>
+        <nav>
+            <ul>
+                <li><a href="#glowna">Start</a></li>
+                <li><a href="#uslugi">Usługi</a></li>
+                <li><a href="#pogoda">Pogoda</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="glowna">
+            <h2>Witaj</h2>
+            <p>Ta strona prezentuje nowoczesne, minimalistyczne podejście do web designu w eleganckim trybie ciemnym. Od początku do końca zadbaliśmy o detale i płynne przejścia.</p>
+        </section>
+
+        <section id="uslugi">
+            <h2>Usługi</h2>
+            <p><strong>Stworzymy stronę internetową za Ciebie.</strong> Odwiedź naszą sekcję kontaktową, aby omówić szczegóły Twojego projektu. Skupiamy się na wydajności i estetyce.</p>
+            <ul>
+                <li>Projektowanie UI/UX</li>
+                <li>Kodowanie i wdrażanie</li>
+                <li>Wsparcie techniczne</li>
+            </ul>
+        </section>
+
+        <section id="pogoda">
+            <h2>☁️ Pogoda</h2>
+            <p>Aktualna informacja o pogodzie.</p>
+            <p style="margin-top: 15px;">Warszawa: 5°C, Bezchmurnie.</p>
+        </section>
+
+        <section id="kontakt">
+            <h2>Kontakt</h2>
+            <p>E-mail: <a href="mailto:Kajetanowczarek@protonmail.com" style="color: var(--accent-main);">Kajetanowczarek@protonmail.com</a></p>
+            <p>Telefon: 507 212 072</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Osobista Strona Kokoszka.</p>
+    </footer>
+
+</body>
+</html>
